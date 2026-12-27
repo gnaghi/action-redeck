@@ -1,0 +1,14 @@
+# Copyright (C) 2026 gnaghi. SPDX-License-Identifier: GPL-3.0-or-later
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_final_locals
+    - unawaited_futures
+    - always_declare_return_types

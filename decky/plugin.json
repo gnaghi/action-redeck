@@ -1,0 +1,13 @@
+{
+  "name": "Action ReDeck",
+  "author": "gnaghi",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "tools"
+    ],
+    "description": "Installe, met à jour et désinstalle Action ReDeck, démarre et arrête son démon, affiche son QR code d'appairage et son état (jeux solo, en local). / Installs, updates and uninstalls Action ReDeck, starts and stops its daemon, shows its pairing QR code and status (single-player games, local only).",
+    "image": ""
+  }
+}

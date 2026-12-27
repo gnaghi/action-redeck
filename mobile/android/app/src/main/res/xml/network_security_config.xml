@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (C) 2026 gnaghi. SPDX-License-Identifier: GPL-3.0-or-later
+
+  Cleartext is forbidden for the whole app; the Java network stack trusts
+  only the system CAs (never user-installed CAs).
+
+  Note: the Flutter app does all networking with dart:io (HttpClient,
+  WebSocket), which does NOT consult this policy (Dart removed that check).
+  The real controls are in Dart code (lib/src/api/transport.dart):
+   - HTTPS with a SecurityContext that trusts no CA + SHA-256 pinning of the
+     Deck's self-signed certificate (fingerprint from the pairing QR);
+   - plain HTTP only when the pairing QR explicitly says s=http (daemon
+     started with insecure-http, debug), only to the paired IP:port, after an
+     explicit confirmation and with a permanent red banner.
+  Android cannot express "cleartext allowed for one LAN IP chosen at runtime"
+  (domain-config needs fixed names, no IP ranges), so this file stays a
+  strict default for any Java-level code that a plugin might add.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

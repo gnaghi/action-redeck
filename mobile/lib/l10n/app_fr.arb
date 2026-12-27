@@ -1,0 +1,1093 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Action ReDeck",
+  "navGame": "Jeu",
+  "navScan": "Scan",
+  "navResults": "Résultats",
+  "navWatch": "Suivi",
+  "settings": "Réglages",
+  "cancel": "Annuler",
+  "ok": "OK",
+  "retry": "Réessayer",
+  "close": "Fermer",
+  "save": "Enregistrer",
+  "refresh": "Rafraîchir",
+  "connOnline": "Connecté",
+  "connConnecting": "Connexion…",
+  "connOffline": "Hors ligne, nouvelle tentative…",
+  "connUnauthorized": "Jeton refusé : ré-appairez le Deck",
+  "connIdle": "Non connecté",
+  "insecureBanner": "Connexion non chiffrée (mode débogage --insecure-http)",
+  "pairTitle": "Appairer un Steam Deck",
+  "pairIntro": "Sur le Deck, lancez « redeck serve » puis scannez le QR code affiché, ou collez l'URL redeck://pair… affichée sous le QR.",
+  "pairScan": "Scanner le QR code",
+  "pairPasteLabel": "URL d'appairage",
+  "pairPaste": "Coller",
+  "pairButton": "Appairer",
+  "pairChecking": "Vérification de la connexion…",
+  "pairInsecureTitle": "Connexion non chiffrée",
+  "pairInsecureBody": "Ce Deck a été lancé avec --insecure-http : le jeton et les données circuleront en clair sur le Wi-Fi. À réserver au débogage sur un réseau de confiance.",
+  "pairInsecureAccept": "Continuer sans chiffrement",
+  "pairErrNotRedeck": "Ce n'est pas une URL d'appairage redeck://pair.",
+  "pairErrVersion": "Version d'appairage non prise en charge : mettez l'application à jour.",
+  "pairErrHost": "Adresse IP du Deck invalide.",
+  "pairErrPort": "Port invalide.",
+  "pairErrToken": "Jeton invalide.",
+  "pairErrFingerprint": "Empreinte du certificat invalide.",
+  "pairErrMissingFp": "Empreinte du certificat absente.",
+  "pairErrScheme": "Paramètres de sécurité incohérents.",
+  "scannerTitle": "Scanner le QR du Deck",
+  "scannerHint": "Visez le QR code affiché par « redeck serve ».",
+  "scannerNotRedeck": "QR code non reconnu",
+  "errNetwork": "Deck injoignable. Vérifiez le Wi-Fi et que « redeck serve » tourne.",
+  "errTimeout": "Le Deck ne répond pas (délai dépassé).",
+  "errPinMismatch": "Le certificat du Deck ne correspond pas à l'empreinte appairée. Ré-appairez si le Deck a été réinstallé ; sinon, quelqu'un s'interpose peut-être.",
+  "errTls": "Échec de la connexion sécurisée.",
+  "errBadResponse": "Réponse inattendue du Deck.",
+  "errUnauthorized": "Jeton refusé : ré-appairez le Deck.",
+  "errGeneric": "Erreur ({code})",
+  "@errGeneric": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "gameNone": "Aucun jeu détecté",
+  "gameNoneHint": "Lancez un jeu solo sur le Deck, ou choisissez un processus ci-dessous.",
+  "gameAppId": "AppID {id}",
+  "@gameAppId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "gameSource": "Détection : {source}",
+  "@gameSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "gameProcesses": "Processus candidats",
+  "gameNoProcesses": "Aucun processus candidat.",
+  "gameShowAll": "Afficher tous mes processus",
+  "gameRecommended": "Recommandé",
+  "gameScore": "score {score}",
+  "@gameScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "gameAttach": "Attacher à {name} ({pid})",
+  "@gameAttach": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pid": {
+        "type": "int"
+      }
+    }
+  },
+  "gameAttached": "Attaché à {name} (PID {pid})",
+  "@gameAttached": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pid": {
+        "type": "int"
+      }
+    }
+  },
+  "gameNotAttached": "Aucun processus attaché",
+  "gameAttachDone": "Attaché. Les résultats précédents ont été effacés.",
+  "guardBanner": "Anti-cheat détecté ({reasons}) : écriture bloquée par le Deck. Réservé aux jeux solo hors ligne.",
+  "@guardBanner": {
+    "placeholders": {
+      "reasons": {
+        "type": "String"
+      }
+    }
+  },
+  "needAttach": "Attachez d'abord un processus dans l'onglet Jeu.",
+  "goToGame": "Aller à Jeu",
+  "newScanTitle": "Nouveau scan",
+  "nextScanTitle": "Scan suivant",
+  "scanType": "Type de valeur",
+  "scanComparison": "Comparaison",
+  "cmpExact": "Valeur exacte",
+  "cmpBetween": "Entre",
+  "cmpUnknown": "Valeur inconnue",
+  "modeExact": "Égal à",
+  "modeChanged": "Modifiée",
+  "modeUnchanged": "Inchangée",
+  "modeIncreased": "Augmentée",
+  "modeDecreased": "Diminuée",
+  "modeBetween": "Entre",
+  "modeIncreasedBy": "Augmentée de",
+  "modeDecreasedBy": "Diminuée de",
+  "scanValue": "Valeur",
+  "scanMin": "Min",
+  "scanMax": "Max",
+  "scanFloatMode": "Précision (flottants)",
+  "fmExact": "Exacte",
+  "fmRounded": "Arrondie",
+  "fmExtreme": "Large",
+  "fmTruncated": "Tronquée",
+  "scanPause": "Mettre le jeu en pause pendant le scan",
+  "scanPauseHint": "Valeurs plus stables ; le jeu reprend à la fin du scan.",
+  "scanStart": "Lancer le scan",
+  "scanRunning": "Scan en cours…",
+  "scanCancel": "Annuler le scan",
+  "scanDone": "Scan terminé : {count} résultats",
+  "@scanDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanDonePaused": "Scan terminé : {count} résultats (jeu mis en pause pendant le scan)",
+  "@scanDonePaused": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanCancelled": "Scan annulé : résultats précédents conservés.",
+  "scanFailed": "Échec du scan : {message}",
+  "@scanFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "scanRound": "Tour {round} : {count} résultats ({type})",
+  "@scanRound": {
+    "placeholders": {
+      "round": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "scanUndo": "Annuler le dernier tour",
+  "scanReset": "Réinitialiser",
+  "scanResetConfirm": "Effacer tous les résultats et recommencer ?",
+  "scanNew": "Nouveau scan",
+  "noModes": "Le Deck ne propose aucun mode pour l'instant.",
+  "valErrEmpty": "Saisissez une valeur.",
+  "valErrNumber": "Nombre invalide.",
+  "valErrRange": "Hors limites pour {type} ({min} à {max}).",
+  "@valErrRange": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "valErrRangeFloat": "Hors limites pour {type}.",
+  "@valErrRangeFloat": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "valErrFinite": "Valeur finie requise (pas NaN ni infini).",
+  "valErrHex": "Octets hexadécimaux attendus, ex. « de ad be ef ».",
+  "valErrWildcard": "Joker « ?? » non pris en charge ici.",
+  "valErrTooLong": "Motif trop long (256 octets au plus).",
+  "valErrMinMax": "Min doit être inférieur ou égal à max.",
+  "resultsNone": "Aucun résultat. Lancez un scan.",
+  "resultsHeader": "{total} résultats · {type}",
+  "@resultsHeader": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "resultsPrev": "avant : {prev}",
+  "@resultsPrev": {
+    "placeholders": {
+      "prev": {
+        "type": "String"
+      }
+    }
+  },
+  "resultsUnreadable": "illisible",
+  "resultsSelected": "{count} sélectionnés",
+  "@resultsSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultsWriteSelected": "Écrire la sélection",
+  "resultsWriteAll": "Écrire tous les résultats",
+  "resultsWriteAllTooMany": "Trop de résultats ({total}) : affinez d'abord avec un scan suivant (maximum {max}).",
+  "@resultsWriteAllTooMany": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "resultsLoadingAll": "Chargement des adresses…",
+  "actionWrite": "Écrire une valeur",
+  "actionWatch": "Ajouter au suivi",
+  "watchAdded": "Ajouté au suivi",
+  "watchFull": "Liste de suivi pleine ou adresse déjà suivie.",
+  "watchEmpty": "Liste de suivi vide. Ajoutez des adresses depuis les résultats.",
+  "watchLabel": "Libellé",
+  "watchRename": "Renommer",
+  "watchRemove": "Retirer",
+  "watchAddManual": "Ajouter une adresse",
+  "watchAddr": "Adresse (0x…)",
+  "watchAddrInvalid": "Adresse hexadécimale invalide.",
+  "writeTitle": "Écrire",
+  "writeTarget": "{count, plural, =1{1 adresse} other{{count} adresses}} · {type}",
+  "@writeTarget": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "writeNewValue": "Nouvelle valeur",
+  "writeButton": "Écrire",
+  "writeDone": "{count, plural, =1{1 adresse écrite} other{{count} adresses écrites}}",
+  "@writeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "writeExecTitle": "Région exécutable",
+  "writeExecBody": "Au moins une adresse se trouve dans une région de code exécutable. Y écrire peut faire planter le jeu. Écrire quand même ?",
+  "writeExecConfirm": "Écrire quand même",
+  "writeGuardTitle": "Écriture refusée",
+  "writeGuardBody": "Le Deck a bloqué l'écriture : {reasons}.",
+  "@writeGuardBody": {
+    "placeholders": {
+      "reasons": {
+        "type": "String"
+      }
+    }
+  },
+  "writeGuardConfirm": "Je confirme qu'il s'agit d'un jeu solo hors ligne.",
+  "writePartialTitle": "Écriture partielle",
+  "writePartialBody": "{written} sur {requested} adresses écrites. Échecs :",
+  "@writePartialBody": {
+    "placeholders": {
+      "written": {
+        "type": "int"
+      },
+      "requested": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonEfault": "adresse illisible",
+  "reasonGuard": "bloquée par un garde-fou",
+  "reasonOutside": "hors d'une région inscriptible",
+  "settingsDeck": "Deck appairé",
+  "settingsSecure": "Chiffré (TLS, certificat épinglé)",
+  "settingsInsecure": "Non chiffré",
+  "settingsFingerprint": "Empreinte : {fp}",
+  "@settingsFingerprint": {
+    "placeholders": {
+      "fp": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsForget": "Oublier ce Deck et ré-appairer",
+  "settingsForgetConfirm": "Oublier ce Deck ? Il faudra scanner à nouveau son QR code.",
+  "settingsAbout": "À propos",
+  "settingsAboutBody": "Action ReDeck — logiciel libre sous licence GPL v3 ou ultérieure. Réservé aux jeux solo en local : aucune fonction anti-anti-cheat, aucun jeu en ligne.",
+  "navCheats": "Cheats",
+  "cheatsTitle": "Tables de cheats",
+  "cheatsNoGame": "Lancez un jeu pour voir ses tables.",
+  "settingsArtCdn": "Images depuis le CDN Steam",
+  "settingsArtCdnHint": "Si le Deck n'a pas l'image du jeu, le téléphone la télécharge chez Valve (l'AppID est alors transmis).",
+  "settingsPauseDefault": "Pause pendant le scan par défaut",
+  "settingsLicenses": "Licences",
+  "gameChipAnticheat": "Anti-cheat",
+  "writeExecAck": "Je comprends le risque",
+  "guardBannerAllowed": "Anti-cheat détecté ({reasons}) : écriture autorisée par le Deck, confirmation demandée à chaque fois. Réservé aux jeux solo hors ligne.",
+  "@guardBannerAllowed": {
+    "placeholders": {
+      "reasons": {
+        "type": "String"
+      }
+    }
+  },
+  "resultsWatchSelected": "Suivre",
+  "resultsLive": "en direct",
+  "watchAddedN": "{count, plural, =1{1 adresse ajoutée au suivi} other{{count} adresses ajoutées au suivi}}",
+  "@watchAddedN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pairSecureNote": "Connexion chiffrée, certificat vérifié par empreinte.",
+  "errForbiddenNotGame": "Ce processus n'appartient pas au jeu détecté : le Deck refuse de s'y attacher. Pour un jeu hors Steam, relancez le démon avec « redeck serve --allow-any-process ».",
+  "errForbiddenSteam": "Le client Steam et son environnement d'exécution sont toujours refusés (protection de votre session Steam).",
+  "errForbidden": "Processus refusé par le Deck.",
+  "errStateChanged": "La session a changé pendant la préparation du scan (autre appareil ?). État relu, vérifiez puis relancez.",
+  "errStorage": "Pas assez de place sur le Deck pour ce scan. Libérez de l'espace disque sur le Deck, ou commencez par une valeur exacte pour réduire le nombre de résultats.",
+  "errUndoUnavailable": "Annulation impossible après un très gros scan : les résultats précédents n'ont pas été conservés.",
+  "procNotAttachableGame": "Hors du jeu détecté : attache refusée",
+  "onlineOnlyBanner": "Jeu uniquement en ligne contre d'autres joueurs : non pris en charge.",
+  "procNotAttachableOnline": "Jeu en ligne contre d'autres joueurs : toujours refusé",
+  "procNotAttachableSteam": "Client Steam ou runtime : toujours refusé",
+  "allowAnyBanner": "Le démon accepte n'importe quel processus (--allow-any-process). Le client Steam reste refusé.",
+  "settingsAllowAny": "Le démon accepte n'importe quel processus",
+  "settingsAllowAnyHint": "Option --allow-any-process active sur le Deck : l'attache n'est plus limitée au jeu détecté. Relancez « redeck serve » sans cette option pour revenir au mode sûr.",
+  "valErrTooLongText": "Texte trop long (256 caractères et 1024 octets au plus).",
+  "valErrWildcardEdge": "Le premier et le dernier octet ne peuvent pas être des jokers « ?? ».",
+  "valErrLength": "La valeur doit faire exactement {size} octets (longueur recherchée).",
+  "@valErrLength": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "bytesCount": "{count, plural, =0{0 octet} =1{1 octet} other{{count} octets}}",
+  "@bytesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bytesCountOf": "{count} / {size} octets",
+  "@bytesCountOf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "typeText": "texte",
+  "typeTextUtf8": "texte UTF-8",
+  "typeTextUtf16": "texte UTF-16",
+  "typeBytes": "octets",
+  "scanText": "Texte",
+  "scanIgnoreCase": "Ignorer la casse",
+  "scanIgnoreCaseHint": "Lettres ASCII seulement (A = a, mais É ≠ é).",
+  "scanBytesHint": "ex. 48 8B 05",
+  "scanBytesHintWildcards": "ex. 48 8B ?? ?? 05 (?? = n'importe quel octet)",
+  "actionFreeze": "Geler",
+  "actionUnfreeze": "Dégeler",
+  "resultsFreezeSelected": "Geler",
+  "freezeButton": "Geler",
+  "freezeDone": "{count, plural, =1{1 valeur gelée} other{{count} valeurs gelées}}",
+  "@freezeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freezeCleared": "{count, plural, =0{Aucun gel actif} =1{1 valeur dégelée} other{{count} valeurs dégelées}}",
+  "@freezeCleared": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freezeClearAll": "Tout dégeler",
+  "freezeTooMany": "Trop de valeurs gelées : {max} au plus.",
+  "@freezeTooMany": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "freezeActive": "Gelée à {value}",
+  "@freezeActive": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "freezeAgain": "Regeler à {value}",
+  "@freezeAgain": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "freezeFailing": "Gel en échec : {reason} ({failures}/10)",
+  "@freezeFailing": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "failures": {
+        "type": "int"
+      }
+    }
+  },
+  "freezeExecBody": "Au moins une adresse se trouve dans une région de code exécutable. La geler réécrit cette mémoire en continu et peut faire planter le jeu. Geler quand même ?",
+  "freezeExecConfirm": "Geler quand même",
+  "freezeErrExec": "région exécutable",
+  "freezeErrPermission": "permission refusée",
+  "freezeRemovedFailures": "Gel retiré : 10 écritures de suite ont échoué.",
+  "freezeRemovedProcessLost": "Gels retirés : le jeu s'est arrêté.",
+  "freezeRemovedDetached": "Gels retirés : détaché du processus.",
+  "freezeRemovedGameChanged": "Gels retirés : le jeu a changé.",
+  "freezeRemovedGuard": "Gels retirés : anti-cheat détecté.",
+  "freezeRemovedShutdown": "Gels retirés : Action ReDeck s'est arrêté sur le Deck.",
+  "freezeRemovedOther": "Gel retiré par le Deck.",
+  "writeFreeze": "Geler cette valeur",
+  "writeFreezeHint": "Réécrite toutes les {ms} ms jusqu'au dégel.",
+  "@writeFreezeHint": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "errFreezeRegion": "Gel refusé : une adresse n'est pas dans une région inscriptible.",
+  "errFreezeWildcard": "Impossible de geler un motif contenant des jokers « ?? ».",
+  "watchSynced": "Liste enregistrée sur le Deck",
+  "watchSyncing": "Synchronisation avec le Deck…",
+  "watchSyncError": "Non enregistrée sur le Deck (copie locale)",
+  "watchLocal": "Copie locale sur ce téléphone",
+  "watchUnresolved": "adresse non résolue",
+  "watchUseSavedAddr": "Utiliser {addr} pour cette session",
+  "@watchUseSavedAddr": {
+    "placeholders": {
+      "addr": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsFreezeInterval": "Fréquence du gel",
+  "settingsFreezeIntervalValue": "Toutes les {ms} ms (s'applique au prochain gel)",
+  "@settingsFreezeIntervalValue": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsFreezeIntervalInvalid": "Entre 50 et 5000 ms.",
+  "gameDetach": "Détacher",
+  "gameDetachConfirmTitle": "Se détacher de {name} ?",
+  "@gameDetachConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "gameDetachConfirmFreezes": "{count, plural, =1{Le gel actif sera retiré.} other{Les {count} gels actifs seront retirés.}}",
+  "@gameDetachConfirmFreezes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gameDetachConfirmScan": "Le scan en cours sera annulé (le jeu n'est jamais laissé en pause).",
+  "gameDetachDone": "Détaché. Le jeu continue normalement.",
+  "gameAttachedChip": "Attaché",
+  "gameAttachedHint": "Session active : scans, écriture et gel possibles.",
+  "gameNotAttachedHint": "Choisissez le processus du jeu puis « Attacher ».",
+  "typeAll": "Tous",
+  "typeHelpTitle": "Types de valeur",
+  "typeHelpBody": "« Tous » cherche la valeur dans tous les types numériques à la fois : chaque résultat indique ensuite son type réel. C'est le bon choix quand on ne connaît pas le type.\n\nint8, int16, int32, int64 : entiers de 1, 2, 4 et 8 octets (int32 = entier 4 octets, le plus courant).\nuint8 … uint64 : mêmes tailles, sans signe. Pour une valeur positive, signé ou non signé ne change rien (mêmes octets) ; seuls les nombres négatifs ou très grands diffèrent.\n\nfloat32 (float) et float64 (double) : nombres à virgule de 4 et 8 octets (noms de Cheat Engine entre parenthèses).",
+  "scanAllNoUnknown": "Valeur inconnue : choisissez un type précis (int32, float…) ; « Tous » ne la propose pas.",
+  "valErrAll": "Nombre décimal attendu (ex. 8169 ou 12,5).",
+  "zeroTitle": "Aucun résultat",
+  "zeroBody": "Ce scan n'a gardé aucune adresse. Pistes :\n• essayer le type « Tous » ou un autre type ;\n• vérifier que la valeur a bien changé dans le jeu avant de relancer le scan ;\n• repartir d'une valeur inconnue, puis « augmentée » / « diminuée » : la valeur affichée peut différer de la valeur stockée, ou être protégée.",
+  "zeroNewAll": "Nouveau scan en Tous",
+  "zeroUndo": "Annuler (revenir)",
+  "watchUnresolvedCount": "{count, plural, =1{1 entrée non résolue : son adresse vient d'une autre session du jeu.} other{{count} entrées non résolues : leurs adresses viennent d'une autre session du jeu.}}",
+  "@watchUnresolvedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "watchUseAll": "Utiliser toutes les adresses pour cette session",
+  "watchUseRiskTitle": "Adresses d'une autre session",
+  "watchUseRiskBody": "Ces adresses ont été enregistrées pendant une autre session du jeu. Si le jeu a été relancé, elles peuvent désigner d'autres données : la lecture est sans danger, mais écrire ou geler peut corrompre la partie ou faire planter le jeu. Vérifiez les valeurs lues avant toute écriture.",
+  "watchUseAllConfirm": "Utiliser les {count} adresses",
+  "@watchUseAllConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errSessionChanged": "Le jeu a été relancé ou détaché entre-temps : ces adresses ne sont plus valables. Rien n'a été envoyé.",
+  "errUnresolved": "Cette valeur est introuvable pour le moment. Chargez une partie dans le jeu, puis réessayez.",
+  "cheatsUpdateTitle": "Mise à jour nécessaire sur le Deck",
+  "cheatsUpdateBody": "Mettez à jour Action ReDeck sur le Deck pour utiliser des tables de cheats ici.",
+  "cheatsNoTables": "Aucune table pour ce jeu. Importez un fichier .CT (table Cheat Engine) enregistré sur ce téléphone.",
+  "cheatsImport": "Importer une table .CT",
+  "cheatsImporting": "Import en cours…",
+  "cheatsImported": "Table « {name} » importée",
+  "@cheatsImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cheatsLoadFailed": "Impossible de lire les tables du Deck.",
+  "tableUnnamed": "Table sans nom",
+  "tableCountPatches": "{count, plural, =1{1 cheat à activer} other{{count} cheats à activer}}",
+  "@tableCountPatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tableCountValues": "{count, plural, =1{1 valeur} other{{count} valeurs}}",
+  "@tableCountValues": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tableCountUnsupported": "{count, plural, =1{1 élément non pris en charge} other{{count} éléments non pris en charge}}",
+  "@tableCountUnsupported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tableErrTooLarge": "Ce fichier est trop gros pour une table de cheats.",
+  "tableErrUnreadable": "Impossible de lire ce fichier. Copiez-le sur le téléphone, puis réessayez.",
+  "tableErrNoPicker": "Ce téléphone n'a pas de sélecteur de fichiers.",
+  "tableErrNotSaved": "Le fichier n'a pas pu être enregistré à cet endroit.",
+  "tableErrInvalid": "Ce fichier n'est pas une table Cheat Engine lisible. Choisissez un fichier .CT.",
+  "tableErrTooMany": "Il y a déjà {max} tables pour ce jeu, c'est le maximum. Supprimez-en une d'abord.",
+  "@tableErrTooMany": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "tableErrGone": "Cette table n'est plus sur le Deck. Importez-la de nouveau dans l'onglet Cheats.",
+  "tableErrGeneric": "Le Deck n'a pas pu faire cette action. Réessayez ; si le problème continue, redémarrez Action ReDeck sur le Deck.",
+  "tableErrScan": "Une recherche est déjà en cours. Attendez qu'elle se termine, puis réessayez.",
+  "tableErrNotAttached": "Le jeu n'est pas attaché. Allez dans l'onglet Jeu, touchez « Attacher », puis réessayez.",
+  "tableErrProcessLost": "Le jeu s'est arrêté. Relancez-le, attachez-le dans l'onglet Jeu, puis réessayez.",
+  "tableErrPermission": "Le Deck refuse l'accès à la mémoire du jeu. Redémarrez Action ReDeck sur le Deck, puis réessayez.",
+  "tableErrDelete": "Un cheat actif n'a pas pu être désactivé, la table est donc conservée. Fermez le jeu, puis supprimez-la.",
+  "tableDelete": "Supprimer la table",
+  "tableDeleteTitle": "Supprimer « {name} » ?",
+  "@tableDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tableDeleteBody": "Ses cheats actifs seront désactivés. Les valeurs déjà ajoutées au suivi restent.",
+  "tableDeleted": "Table supprimée",
+  "tableExport": "Enregistrer une copie (.CT)",
+  "tableExported": "Fichier enregistré",
+  "tableTruncated": "Cette table est très grande : seul le début est affiché.",
+  "tableAttachHint": "Attachez le jeu (onglet Jeu) pour activer ces cheats et lire les valeurs.",
+  "tablePatchesHint": "Mettez à jour Action ReDeck sur le Deck pour activer ces cheats.",
+  "tableNothingUsable": "Rien dans cette table n'est utilisable pour le moment.",
+  "tableUnsupportedTitle": "Non pris en charge ({count})",
+  "@tableUnsupportedTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tableUnsupportedHint": "Ces éléments ne sont jamais exécutés. Ils restent dans le fichier d'origine.",
+  "tableUnsupportedLine": "Ligne concernée dans la table",
+  "patchOn": "Activé",
+  "patchOff": "Désactivé",
+  "patchMismatch": "Prévu pour une autre version du jeu : impossible à activer ici.",
+  "patchUnavailable": "Indisponible : le jeu n'est pas attaché.",
+  "patchNotFound": "Indisponible : la partie du jeu à modifier n'est pas chargée.",
+  "patchEnabled": "« {name} » activé",
+  "@patchEnabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchDisabled": "« {name} » désactivé, le jeu est remis comme avant",
+  "@patchDisabled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchConfirmTitle": "Activer « {name} » ?",
+  "@patchConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchConfirmBody": "Ce cheat change le programme du jeu pendant qu'il tourne, en mémoire seulement : les fichiers du jeu ne sont pas touchés.\n\n• Avant de changer quoi que ce soit, le Deck vérifie que le cheat correspond à votre version du jeu.\n• Le jeu est remis comme avant quand vous désactivez le cheat ou détachez le jeu.\n• Le jeu peut planter : sauvegardez votre partie d'abord.\n\nCette question n'est posée qu'une fois par table. N'utilisez que des tables dont vous connaissez l'origine.",
+  "patchConfirmOk": "Activer",
+  "patchRefusedTitle": "« {name} » n'a pas été activé",
+  "@patchRefusedTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchNotDisabledTitle": "« {name} » n'a pas été désactivé",
+  "@patchNotDisabledTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchErrMismatch": "Cette table est faite pour une autre version du jeu. Rien n'a été changé. Cherchez une table pour votre version.",
+  "patchErrMismatchOff": "Le jeu ne contient plus ce que le cheat y avait mis, le Deck n'y touche donc pas. Pour repartir de zéro, relancez le jeu.",
+  "patchErrNotFound": "L'endroit à modifier est introuvable dans le jeu. Soit la table est faite pour une autre version, soit cette partie du jeu n'est pas encore chargée : entrez dans une partie, puis réessayez.",
+  "patchErrAmbiguous": "Plusieurs endroits du jeu correspondent à ce cheat. Impossible de savoir lequel est le bon, rien n'a donc été changé.",
+  "patchRestoreFailed": "Un cheat n'a pas pu être désactivé proprement : le jeu reste modifié. Relancez le jeu pour revenir à la normale.",
+  "valueNotLocatable": "Position inconnue : dépend d'un script non pris en charge.",
+  "valueSearchable": "Position à retrouver",
+  "valueWatched": "Dans le suivi",
+  "valueAddAll": "{count, plural, =1{Ajouter la valeur au suivi} other{Ajouter les {count} valeurs au suivi}}",
+  "@valueAddAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "valuesAdded": "{count, plural, =1{1 valeur ajoutée au suivi} other{{count} valeurs ajoutées au suivi}}",
+  "@valuesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "valuesSkipped": "{count, plural, =1{Suivi plein : 1 valeur n'a pas été ajoutée.} other{Suivi plein : {count} valeurs n'ont pas été ajoutées.}}",
+  "@valuesSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "valuesRestored": "{count, plural, =1{1 valeur retrouvée} other{{count} valeurs retrouvées}}",
+  "@valuesRestored": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "locateTitle": "Retrouver les valeurs",
+  "locateCardBody": "{count, plural, =1{1 valeur de cette table change de place à chaque partie. Donnez sa valeur actuelle pour la retrouver.} other{{count} valeurs de cette table changent de place à chaque partie. Donnez-en une seule, visible à l'écran, pour les retrouver toutes.}}",
+  "@locateCardBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "locateCardDone": "Ces valeurs sont dans votre suivi.",
+  "locateSeeWatch": "Voir le suivi",
+  "locateAgain": "Retrouver à nouveau",
+  "locateIntro": "Choisissez une valeur que vous voyez en ce moment dans le jeu (par exemple l'or), puis tapez le nombre affiché.",
+  "locateWhich": "Quelle valeur voyez-vous ?",
+  "locateNumber": "Nombre affiché dans le jeu",
+  "locatePick": "Choisissez une valeur.",
+  "locateTwice": "Cette valeur est déjà choisie.",
+  "locateAddKnown": "Ajouter une autre valeur visible",
+  "locateRemoveKnown": "Retirer cette ligne",
+  "locateSearch": "Chercher",
+  "locateSearching": "Recherche dans la mémoire du jeu… (30 secondes au plus)",
+  "locateNone": "Rien trouvé. Vérifiez que le nombre est toujours le même dans le jeu, tapez-le sans espace ni séparateur de milliers, ou essayez une autre valeur.",
+  "locateOne": "Trouvé ! Vérifiez que ces nombres sont bien ceux du jeu.",
+  "locateChosen": "Vérifiez que ces nombres sont bien ceux du jeu.",
+  "locateMany": "Plusieurs endroits correspondent. Ajoutez une deuxième valeur visible dans le jeu pour trouver le bon.",
+  "locateManyPick": "Ou choisissez la liste qui ressemble à votre partie :",
+  "locateManyMore": "Il y en a d'autres, non affichées.",
+  "locateCandidate": "Possibilité {n}",
+  "@locateCandidate": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "locateBack": "Voir les autres possibilités",
+  "locateUse": "{count, plural, =1{Utiliser cette valeur} other{Utiliser ces {count} valeurs}}",
+  "@locateUse": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "locateErrTimeout": "La recherche a pris trop de temps. Ajoutez une deuxième valeur, ou réessayez dans un endroit calme du jeu.",
+  "locateErrRefused": "Le Deck ne peut pas chercher avec ces valeurs. Vérifiez les nombres tapés ou choisissez une autre valeur.",
+  "stalePrevious": "Partie précédente",
+  "staleBanner": "{count, plural, =1{Le jeu a été relancé : 1 valeur a changé de place. Elle n'est ni lue ni modifiée tant qu'elle n'est pas retrouvée.} other{Le jeu a été relancé : {count} valeurs ont changé de place. Elles ne sont ni lues ni modifiées tant qu'elles ne sont pas retrouvées.}}",
+  "@staleBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staleFind": "Retrouver",
+  "staleNoSource": "{count, plural, =1{1 valeur ne vient pas d'une table : cherchez-la de nouveau avec un scan, ou importez sa table dans l'onglet Cheats.} other{{count} valeurs ne viennent pas d'une table : cherchez-les de nouveau avec un scan, ou importez leur table dans l'onglet Cheats.}}",
+  "@staleNoSource": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staleRemove": "{count, plural, =1{Retirer cette valeur} other{Retirer ces {count} valeurs}}",
+  "@staleRemove": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staleRemoveConfirm": "{count, plural, =1{Retirer 1 valeur du suivi ?} other{Retirer {count} valeurs du suivi ?}}",
+  "@staleRemoveConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staleExplain": "Cette valeur a été trouvée avant le dernier démarrage du jeu. Elle a changé de place depuis : l'ancienne adresse n'est donc plus utilisée.",
+  "watchExport": "Enregistrer le suivi en .CT",
+  "reasonCtInjection": "Ajoute du nouveau code au jeu d'une façon que le Deck ne sait pas reproduire.",
+  "reasonCtLua": "Script Lua : jamais exécuté.",
+  "reasonCtAsm": "Contient des instructions que le Deck ne sait pas traduire.",
+  "reasonCtSymbol": "Dépend d'un repère que cette table ne définit pas.",
+  "reasonCtNoOriginal": "Ne dit pas comment remettre le jeu comme avant : il serait impossible de le désactiver.",
+  "reasonCtType": "Type de valeur propre à Cheat Engine, pas encore pris en charge.",
+  "reasonCtSyntax": "Écrit d'une façon que le Deck ne comprend pas.",
+  "reasonCtTooLarge": "Trop grand pour être utilisé sans risque.",
+  "reasonCtForms": "Fenêtres de Cheat Engine : sans objet ici.",
+  "reasonCtStructures": "Descriptions de structures pour Cheat Engine : non utilisées.",
+  "reasonCtFiles": "Fichiers joints à la table : jamais ouverts.",
+  "reasonCtSymbols": "Repères enregistrés à part dans la table : non utilisés.",
+  "reasonCtCodeList": "Liste d'extraits de code : non utilisée.",
+  "reasonCtUnknown": "Élément inconnu d'Action ReDeck : laissé de côté.",
+  "patchNotChecked": "Vérification en cours…",
+  "patchPattern": "Introuvable dans le jeu : autre version, ou partie pas encore chargée.",
+  "patchAmbiguous": "Indisponible : plusieurs endroits du jeu correspondent.",
+  "patchErrOverlap": "Ce cheat change la même partie du jeu que « {name} », qui est activé. Désactivez d'abord « {name} ».",
+  "@patchErrOverlap": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchErrOverlapOther": "Un autre cheat déjà activé change la même partie du jeu. Désactivez-le d'abord.",
+  "patchErrShared": "Cette partie du jeu ne peut pas être changée sans risque. Rien n'a été fait.",
+  "patchErrTimeout": "Le Deck a mis trop de temps à trouver l'endroit à modifier. Réessayez à un moment calme du jeu.",
+  "patchOffConfirmTitle": "Désactiver « {name} » ?",
+  "@patchOffConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "patchOffConfirmBody": "Ce cheat était déjà en place quand Action ReDeck a démarré sur le Deck. Le désactiver remet le programme du jeu comme avant, pendant qu'il tourne. Sauvegardez votre partie d'abord : le jeu peut planter.",
+  "patchOffConfirmOk": "Désactiver",
+  "detachRestoreFailed": "{count, plural, =1{Détaché, mais 1 cheat n'a pas pu être retiré : il reste actif. Relancez le jeu pour l'effacer.} other{Détaché, mais {count} cheats n'ont pas pu être retirés : ils restent actifs. Relancez le jeu pour les effacer.}}",
+  "@detachRestoreFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "locateErrBusy": "Le Deck cherche déjà des valeurs, peut-être pour un autre appareil. Attendez quelques secondes, puis réessayez.",
+  "keepAction": "Garder après un redémarrage",
+  "keepExplain": "Le jeu range ces valeurs ailleurs à chaque démarrage. En comparant deux démarrages, le Deck peut apprendre à les retrouver seul : vous devrez relancer le jeu une fois.",
+  "keepMax": "{max} valeurs au plus à la fois.",
+  "@keepMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "keepStart": "{count, plural, =0{Choisissez une valeur} =1{Garder cette valeur} other{Garder ces {count} valeurs}}",
+  "@keepStart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepOffer": "{count, plural, =1{1 valeur sera à retrouver au prochain démarrage du jeu.} other{{count} valeurs seront à retrouver au prochain démarrage du jeu.}}",
+  "@keepOffer": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepRunning": "Étape 1 sur 2 : recherche…",
+  "keepRunningBody": "Une minute au plus. Restez à un moment calme du jeu, sans charger de partie.",
+  "keepStep1Title": "Première étape réussie",
+  "keepRestartBody": "Sauvegardez votre partie, relancez le jeu, puis revenez ici : la fin se fait en une minute.",
+  "keepWaitTitle": "1 redémarrage à faire",
+  "keepWaitDone": "J'ai relancé le jeu",
+  "keepFindTitle": "Étape 2 sur 2",
+  "keepFindBody": "Le jeu a été relancé. Chargez votre partie, puis tapez un nombre visible dans le jeu.",
+  "keepFindByHand": "Le jeu a été relancé. Chargez votre partie, puis retrouvez ces valeurs avec un scan.",
+  "keepFindGo": "Retrouver et terminer",
+  "keepVerifyBody": "Les valeurs sont retrouvées. Il ne reste qu'à terminer.",
+  "keepFinish": "Terminer",
+  "keepDoneTitle": "Adresse permanente trouvée",
+  "keepDoneBody": "{count, plural, =1{1 valeur s'affichera désormais toute seule à chaque partie.} other{{count} valeurs s'afficheront désormais toutes seules à chaque partie.}}",
+  "@keepDoneBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepNoneTitle": "Rien trouvé cette fois",
+  "keepNoneBody": "Le Deck n'a pas trouvé d'adresse permanente pour : {names}. Votre suivi n'a pas changé. Un nouvel essai, avec plusieurs valeurs à la fois, peut réussir.",
+  "@keepNoneBody": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "keepNoneFor": "Pas d'adresse permanente trouvée pour : {names}. Ces valeurs restent comme avant.",
+  "@keepNoneFor": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "keepNotSaved": "Pas encore enregistré sur le Deck. Vérifiez la connexion, puis touchez « Réessayer » dans le Suivi.",
+  "keepPartialTitle": "Il manque des valeurs",
+  "keepPartialBody": "Pas encore retrouvées : {names}. Si vous terminez sans elles, il faudra un autre redémarrage du jeu pour les garder.",
+  "@keepPartialBody": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "keepPartialLater": "Les chercher d'abord",
+  "keepPartialOk": "Terminer sans elles",
+  "keepScanTitle": "À retrouver avec un scan",
+  "keepScanBody": "Cherchez chaque valeur dans l'onglet Scan avec le type indiqué. Dans les résultats, touchez la bonne ligne, puis « C'est … ».",
+  "keepScanGo": "Aller au scan",
+  "keepThisIs": "C'est « {name} »",
+  "@keepThisIs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "keepFoundOne": "{count, plural, =1{Retrouvée. Il en reste 1.} other{Retrouvée. Il en reste {count}.}}",
+  "@keepFoundOne": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepAbandon": "Abandonner",
+  "keepAbandonBody": "Abandonner ? Les valeurs restent dans le suivi, mais elles seront à retrouver à chaque démarrage du jeu.",
+  "keepLost": "Introuvable pour le moment. Chargez votre partie. Si rien ne change, le jeu a peut-être été mis à jour.",
+  "keepSameTitle": "Le jeu n'a pas encore été relancé",
+  "keepSameProcess": "Quittez complètement le jeu, lancez-le de nouveau, puis revenez ici.",
+  "keepNoGameTitle": "Aucun jeu lancé",
+  "keepNoGameBody": "Lancez le jeu sur le Deck et chargez votre partie, puis réessayez.",
+  "keepErrTitle": "La recherche s'est arrêtée",
+  "keepErrFailed": "Le Deck n'a pas pu terminer. Rien n'a changé dans votre suivi : réessayez à un moment calme du jeu.",
+  "keepErrTimeout": "Le Deck a mis trop de temps. Rien n'a changé dans votre suivi : réessayez à un moment calme du jeu, ou avec moins de valeurs.",
+  "keepErrGone": "Cette recherche n'est plus sur le Deck. Recommencez avec « Garder après un redémarrage ».",
+  "keepErrNoPath": "Aucune valeur n'est à la place attendue. Rien n'a changé dans votre suivi, et la recherche est gardée. Vérifiez les valeurs du suivi : si elles sont fausses, touchez « Retrouver », puis recommencez. Si elles sont justes, abandonnez cette recherche et refaites-en une.",
+  "keepErrChanged": "Le jeu a redémarré entre-temps. Rien n'a changé dans votre suivi : recommencez.",
+  "freezeErrUnresolved": "introuvable pour le moment",
+  "makeAction": "Créer un cheat",
+  "makeTitle": "Créer un cheat",
+  "makeTable": "Mes cheats",
+  "makeHint": "Pas de table pour ce jeu ? Créez vos propres cheats : cherchez une valeur, touchez-la dans les résultats, puis « Créer un cheat ».",
+  "makePlay": "Retournez au jeu et faites changer « {name} » : perdez-en, gagnez-en. Ce qui la modifie s'affichera ici. Rien n'est changé dans le jeu pour l'instant.",
+  "@makePlay": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "makeChoose": "Voici ce qui modifie cette valeur dans le jeu. Touchez celui que vous voulez changer. Vous pouvez continuer à jouer pour en trouver d'autres.",
+  "makeUp": "Fait monter la valeur",
+  "makeDown": "Fait baisser la valeur",
+  "makeBoth": "Fait monter et baisser la valeur",
+  "makeSame": "Réécrit la valeur sans la changer",
+  "makeHits": "{count, plural, =1{Vu une fois} other{Vu {count} fois}}",
+  "@makeHits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "makeAlone": "Ne touche que cette valeur",
+  "makeShared": "{count, plural, =1{Modifie aussi une autre valeur} other{Modifie aussi {count} autres valeurs}}",
+  "@makeShared": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "makeSharedHelp": "{count, plural, =1{Attention : le jeu s'en sert aussi pour une autre valeur, peut-être celle d'un ennemi. Le cheat agira sur les deux.} other{Attention : le jeu s'en sert aussi pour {count} autres valeurs, peut-être celles des ennemis. Le cheat agira sur toutes.}}",
+  "@makeSharedHelp": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "makeOwn": "C'est un de vos cheats actifs : désactivez-le pour en créer un autre ici",
+  "makeUnusable": "Impossible d'en faire un cheat",
+  "makeEnded": "La surveillance est terminée. Vous pouvez encore choisir ci-dessous.",
+  "makeTooFrequent": "Le jeu réécrit cette valeur sans arrêt : la surveillance s'est arrêtée pour ne pas le ralentir.",
+  "makeAgain": "Surveiller de nouveau",
+  "makeWhat": "Que doit faire le cheat ?",
+  "effectNoDecrease": "Ne baisse plus",
+  "effectNoDecreaseHelp": "Les gains passent, les pertes sont annulées. Idéal pour la vie ou l'argent.",
+  "effectNoIncrease": "Ne monte plus",
+  "effectNoIncreaseHelp": "Les baisses passent, les hausses sont annulées. Pour un temps d'attente ou une alerte.",
+  "effectBlock": "Ne change plus",
+  "effectBlockHelp": "Cette partie du jeu ne modifie plus rien, ni en plus ni en moins.",
+  "effectMultiply": "Gains multipliés",
+  "effectMultiplyHelp": "Ce que vous gagnez est multiplié, les pertes restent normales.",
+  "effectSet": "Valeur fixe",
+  "effectSetHelp": "À chaque changement, le jeu met toujours cette valeur.",
+  "effectFactor": "Multiplier par",
+  "effectFactorHelp": "De 2 à 1000",
+  "effectValue": "Valeur",
+  "makeName": "Nom du cheat",
+  "makeCreate": "Créer ce cheat",
+  "makeDone": "« {name} » est créé. Activez-le quand vous voulez.",
+  "@makeDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "makeRefused": "Ce cheat n'a pas été créé",
+  "makeUnfreeze": "« {name} » est figée : le jeu ne peut pas la faire changer. Il faut la libérer d'abord.",
+  "@makeUnfreeze": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "makeDelete": "Supprimer le cheat « {name} » ? S'il est actif, le jeu est remis comme avant.",
+  "@makeDelete": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "makeAll": "Un cheat pour chacune des {count} valeurs",
+  "@makeAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "makeAllHelp": "Utile quand elles changent ensemble et que vous ne savez pas laquelle compte.",
+  "makeStep": "Valeur {index} sur {count}",
+  "@makeStep": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "makeSkip": "Passer",
+  "makeFinish": "Terminer"
+}

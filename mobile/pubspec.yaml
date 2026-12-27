@@ -1,0 +1,48 @@
+# Action ReDeck mobile client.
+# Copyright (C) 2026 gnaghi. SPDX-License-Identifier: GPL-3.0-or-later
+name: redeck_mobile
+description: "Action ReDeck — remote memory scanner client for the Steam Deck (solo games only)."
+publish_to: 'none'
+version: 0.10.4+13
+
+environment:
+  sdk: ^3.12.2
+
+# As few dependencies as possible. Versions are pinned
+# exactly; pubspec.lock is committed. HTTP, WebSocket, TLS pinning and SHA-256
+# are implemented with dart:io / plain Dart, without extra packages.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_secure_storage: 11.2.0
+  intl: 0.20.2
+  mobile_scanner: 7.5.1
+  shared_preferences: 2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  # Bundled fonts (SIL OFL 1.1, licenses next to the files and registered in
+  # the app's license page). No font is ever fetched from the network.
+  assets:
+    - assets/images/logo.png
+    - assets/fonts/Inter-OFL.txt
+    - assets/fonts/SpaceGrotesk-OFL.txt
+    - assets/fonts/JetBrainsMono-OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Variable.ttf
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Variable.ttf
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Variable.ttf

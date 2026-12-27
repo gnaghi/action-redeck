@@ -1,0 +1,26 @@
+# Build results
+/dist/
+/mobile/build/
+/mobile/android/build/
+/mobile/android/.kotlin/
+/mobile/.dart_tool/
+/decky/dist/
+/decky/node_modules/
+*.apk
+*.so
+*.exe
+__pycache__/
+
+# Local data
+/data/
+/internal/cheats/ct/testdata/local/
+
+# Signing keys
+key.properties
+*.jks
+*.keystore
+
+# Editors and systems
+.idea/
+.DS_Store
+.env

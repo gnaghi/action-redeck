@@ -1,0 +1,37 @@
+00010000-00011000 rw-p 00000000 00:00 0
+00011000-00012000 r--s 00000000 103:08 9639724                           /home/deck/.local/share/Steam/compatibilitytools.d/GE-Proton10-24/files/share/wine/nls/l_intl.nls
+00020000-00021000 rw-p 00000000 00:00 0
+00021000-00030000 ---p 00000000 00:00 0
+00030000-00230000 rw-p 00000000 00:00 0
+00400000-00401000 r--p 00000000 103:08 1200001                           /home/deck/.local/share/Steam/steamapps/common/Example Game/ExampleGame.exe
+00401000-00a00000 r-xp 00001000 103:08 1200001                           /home/deck/.local/share/Steam/steamapps/common/Example Game/ExampleGame.exe
+00a00000-00c00000 r--p 00600000 103:08 1200001                           /home/deck/.local/share/Steam/steamapps/common/Example Game/ExampleGame.exe
+00c00000-00c40000 rw-p 00800000 103:08 1200001                           /home/deck/.local/share/Steam/steamapps/common/Example Game/ExampleGame.exe
+00c40000-00d00000 rw-p 00000000 00:00 0
+01000000-01800000 rw-p 00000000 00:00 0
+7d000000-7d001000 r--p 00000000 103:08 1300001                           /home/deck/.local/share/Steam/compatibilitytools.d/GE-Proton10-24/files/bin/wine64-preloader
+7d001000-7d002000 r-xp 00001000 103:08 1300001                           /home/deck/.local/share/Steam/compatibilitytools.d/GE-Proton10-24/files/bin/wine64-preloader
+7d002000-7d003000 r--p 00002000 103:08 1300001                           /home/deck/.local/share/Steam/compatibilitytools.d/GE-Proton10-24/files/bin/wine64-preloader
+7d003000-7d004000 rw-p 00003000 103:08 1300001                           /home/deck/.local/share/Steam/compatibilitytools.d/GE-Proton10-24/files/bin/wine64-preloader
+7d004000-7d005000 rw-p 00000000 00:00 0
+7d005000-7d026000 rw-p 00000000 00:00 0                                  [heap]
+7f0000000000-7f0000021000 rw-p 00000000 00:00 0
+7f0000021000-7f0004000000 ---p 00000000 00:00 0
+7f1000000000-7f1000300000 rw-p 00000000 00:00 0
+7f1000300000-7f1000310000 rw-p 00000000 00:00 0
+7f1000310000-7f1000318000 rw-p 00000000 00:00 0
+7f2000000000-7f2000020000 rw-p 00000000 103:08 1400001                   /home/deck/.local/share/Steam/steamapps/compatdata/1234560/pfx/drive_c/users/steamuser/AppData/Local/Example Game/shader cache.bin
+7f3000000000-7f3000100000 r--p 00000000 103:08 2100001                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7f3000100000-7f3000200000 r-xp 00100000 103:08 2100001                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7f3000200000-7f3000204000 r--p 00200000 103:08 2100001                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7f3000204000-7f3000206000 rw-p 00204000 103:08 2100001                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7f3000206000-7f3000213000 rw-p 00000000 00:00 0
+7f4000000000-7f4000001000 r--p 00000000 103:08 3100001                   /home/deck/.local/share/Steam/ubuntu12_64/gameoverlayrenderer.so
+7f4000001000-7f4000002000 r-xp 00001000 103:08 3100001                   /home/deck/.local/share/Steam/ubuntu12_64/gameoverlayrenderer.so
+7f4000002000-7f4000003000 rw-p 00002000 103:08 3100001                   /home/deck/.local/share/Steam/ubuntu12_64/gameoverlayrenderer.so
+7f5000000000-7f5000400000 rw-s 00000000 00:06 2048                       /dev/dri/renderD128
+7f5000400000-7f5000500000 rw-s 00000000 00:01 4096                       /memfd:wine-shared (deleted)
+7ffd00000000-7ffd00021000 rw-p 00000000 00:00 0                          [stack]
+7ffd00100000-7ffd00104000 r--p 00000000 00:00 0                          [vvar]
+7ffd00104000-7ffd00106000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

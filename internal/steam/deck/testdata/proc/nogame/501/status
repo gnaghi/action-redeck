@@ -1,0 +1,8 @@
+Name:	firefox
+State:	S (sleeping)
+Pid:	501
+PPid:	500
+Uid:	1001	1001	1001	1001
+Gid:	1001	1001	1001	1001
+VmData:	 3000000 kB
+Threads:	80

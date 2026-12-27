@@ -1,0 +1,51 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 gnaghi -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <title>Action ReDeck</title>
+  <defs>
+    <linearGradient id="rainbow" gradientUnits="userSpaceOnUse" x1="118" y1="0" x2="442" y2="30">
+      <stop offset="0" stop-color="#0b6b3a"/>
+      <stop offset="0.13" stop-color="#1f8f3a"/>
+      <stop offset="0.24" stop-color="#c9c81e"/>
+      <stop offset="0.36" stop-color="#f0b429"/>
+      <stop offset="0.47" stop-color="#ee6a3c"/>
+      <stop offset="0.58" stop-color="#d81e4e"/>
+      <stop offset="0.74" stop-color="#b0128a"/>
+      <stop offset="0.88" stop-color="#5a1a9a"/>
+      <stop offset="1" stop-color="#2c1a7a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d9096"/>
+      <stop offset=".22" stop-color="#e4e6e9"/>
+      <stop offset=".47" stop-color="#74777d"/>
+      <stop offset=".53" stop-color="#5d6066"/>
+      <stop offset=".78" stop-color="#dcdee2"/>
+      <stop offset="1" stop-color="#85888e"/>
+    </linearGradient>
+    <path id="letters" fill-rule="evenodd" d="
+      M178 150 H226 L284 345 H236 L223 301 H181 L168 345 H120 Z M202 230 L191 267 H213 Z
+      M308 150 H383 A60 60 0 0 1 400 267 L434 345 H384 L354 273 V235 H378 A22 22 0 0 0 378 191 H352 V345 H308 Z
+    "/>
+  </defs>
+  <rect width="108" height="108" fill="url(#steel)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.6">
+    <circle cx="54" cy="54" r="30"/>
+    <path d="M0 54 H108 M54 0 V108"/>
+  </g>
+  <g transform="translate(54 54) scale(.175) translate(-284 -250)">
+    <g fill="#14121c">
+      <use href="#letters" x="10" y="10"/>
+      <use href="#letters" x="9" y="9"/>
+      <use href="#letters" x="8" y="8"/>
+      <use href="#letters" x="7" y="7"/>
+      <use href="#letters" x="6" y="6"/>
+      <use href="#letters" x="5" y="5"/>
+      <use href="#letters" x="4" y="4"/>
+      <use href="#letters" x="3" y="3"/>
+      <use href="#letters" x="2" y="2"/>
+      <use href="#letters" x="1" y="1"/>
+    </g>
+    <use href="#letters" x="-3" y="-3" fill="#fff" fill-opacity=".8"/>
+    <use href="#letters" fill="url(#rainbow)"/>
+  </g>
+</svg>

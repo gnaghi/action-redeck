@@ -1,0 +1,81 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 gnaghi -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <title>Action ReDeck</title>
+  <defs>
+    <linearGradient id="rainbow" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="1075" y2="90">
+      <stop offset="0" stop-color="#0b6b3a"/>
+      <stop offset="0.13" stop-color="#1f8f3a"/>
+      <stop offset="0.24" stop-color="#c9c81e"/>
+      <stop offset="0.36" stop-color="#f0b429"/>
+      <stop offset="0.47" stop-color="#ee6a3c"/>
+      <stop offset="0.58" stop-color="#d81e4e"/>
+      <stop offset="0.74" stop-color="#b0128a"/>
+      <stop offset="0.88" stop-color="#5a1a9a"/>
+      <stop offset="1" stop-color="#2c1a7a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d9096"/>
+      <stop offset=".22" stop-color="#e4e6e9"/>
+      <stop offset=".47" stop-color="#74777d"/>
+      <stop offset=".53" stop-color="#5d6066"/>
+      <stop offset=".78" stop-color="#dcdee2"/>
+      <stop offset="1" stop-color="#85888e"/>
+    </linearGradient>
+    <path id="letters" d="
+      M178 150 L226 150 L168 345 L120 345 Z
+      M178 150 L226 150 L368.8 630 L320.8 630 Z
+      M158 268 L240 268 L240 300 L158 300 Z
+      M430 150 H385 A97.5 97.5 0 0 0 385 345 H430 V301 H385 A53.5 53.5 0 0 1 385 194 H430 Z
+      M446 150 L582 150 L582 194 L446 194 Z
+      M492 150 L536 150 L536 345 L492 345 Z
+      M606 150 L650 150 L650 345 L606 345 Z
+      M606 134 L606 92 L650 134 Z
+      M886 150 L930 150 L930 345 L886 345 Z
+      M886 150 L936 150 L1042 345 L992 345 Z
+      M998 100 L1042 100 L1042 345 L998 345 Z
+      M120 405 H195 A60 60 0 0 1 212 522 L246 600 H196 L166 528 V490 H190 A22 22 0 0 0 190 446 H164 V600 H120 Z
+      M319.8 405 L442 405 L442 449 L332.9 449 Z
+      M342.5 481 L424 481 L424 525 L355.5 525 Z
+      M364.8 556 L442 556 L442 600 L377.8 600 Z
+      M470 405 H525 A97.5 97.5 0 0 1 525 600 H470 Z M514 449 V556 H525 A53.5 53.5 0 0 0 525 449 Z
+      M650 405 L694 405 L694 600 L650 600 Z
+      M650 405 L762 405 L762 449 L650 449 Z
+      M650 481 L746 481 L746 525 L650 525 Z
+      M650 556 L762 556 L762 600 L650 600 Z
+      M896 405 H880 A97.5 97.5 0 0 0 880 600 H896 V556 H880 A53.5 53.5 0 0 1 880 449 H896 Z
+      M920 405 L964 405 L964 600 L920 600 Z
+      M1010 405 L1064 405 L1004 510 L950 510 Z
+      M966 482 L1018 482 L1092 650 L1040 650 Z
+    "/>
+    <g id="sight" fill="none">
+      <circle cx="772" cy="247" r="74" stroke-width="22"/>
+      <path d="M674 247 H870 M772 143 V351" stroke-width="13"/>
+    </g>
+  </defs>
+  <rect width="1200" height="720" fill="#12307c"/>
+  <rect x="36" y="36" width="1128" height="648" fill="url(#steel)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="7">
+    <circle cx="330" cy="375" r="250"/>
+    <path d="M36 375 H1164 M330 36 V684"/>
+  </g>
+  <path d="M92 60 V82 M138 60 V82 M184 60 V82 M230 60 V82 M276 60 V82
+           M322 60 V82 M368 60 V82 M414 60 V82 M460 60 V82 M506 60 V82"
+        stroke="#f0a63a" stroke-width="16"/>
+  <rect x="120" y="660" width="800" height="11" fill="url(#rainbow)"/>
+  <g fill="#14121c">
+    <use href="#letters" x="9" y="9"/>
+    <use href="#letters" x="8" y="8"/>
+    <use href="#letters" x="7" y="7"/>
+    <use href="#letters" x="6" y="6"/>
+    <use href="#letters" x="5" y="5"/>
+    <use href="#letters" x="4" y="4"/>
+    <use href="#letters" x="3" y="3"/>
+    <use href="#letters" x="2" y="2"/>
+    <use href="#letters" x="1" y="1"/>
+  </g>
+  <use href="#letters" x="-2.5" y="-2.5" fill="#fff" fill-opacity=".75"/>
+  <use href="#letters" fill="url(#rainbow)"/>
+  <use href="#sight" x="-2.5" y="-2.5" stroke="#fff" stroke-opacity=".6"/>
+  <use href="#sight" stroke="#17151f"/>
+</svg>

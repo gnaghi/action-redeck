@@ -1,0 +1,9 @@
+"AppState"
+{
+	"appid"		"12345"
+	"universe"		"1"
+	"name"		"Redeck Test Game"
+	"StateFlags"		"4"
+	"installdir"		"Redeck Test Game"
+	"SizeOnDisk"		"1048576"
+}

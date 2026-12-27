@@ -1,0 +1,16 @@
+"libraryfolders"
+{
+	"0"
+	{
+		"path"		"/nonexistent/redeck-test-root"
+		"label"		""
+		"apps"
+		{
+			"12345"		"1048576"
+		}
+	}
+	"1"
+	{
+		"path"		"/nonexistent/redeck-sdcard"
+	}
+}

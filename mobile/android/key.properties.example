@@ -1,0 +1,14 @@
+# redeck: release signing template. PLACEHOLDERS ONLY, never commit the real file.
+# Modèle de signature release. VALEURS FICTIVES uniquement, ne jamais committer le vrai fichier.
+#
+# Copy to / copier vers : ~/.config/redeck/key.properties   (chmod 600)
+# Override the location with / autre emplacement : REDECK_KEY_PROPERTIES=/path/to/key.properties
+#
+# storeFile: absolute path, "~/..." or relative to this file's directory.
+# storeFile : chemin absolu, « ~/... » ou relatif au dossier de ce fichier.
+# keytool creates PKCS12 keystores by default: keyPassword must equal storePassword.
+# keytool crée un keystore PKCS12 par défaut : keyPassword doit être égal à storePassword.
+storeFile=~/.config/redeck/android-release.jks
+storePassword=CHANGE_ME
+keyAlias=redeck
+keyPassword=CHANGE_ME

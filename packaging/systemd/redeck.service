@@ -1,0 +1,39 @@
+# Copyright (C) 2026 gnaghi
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Action ReDeck daemon as a systemd *user* unit. Installed into
+# ~/.config/systemd/user/redeck.service by the Decky plugin ("Install
+# redeck", bundled as bin/redeck.service) or by scripts/install-deck.sh.
+# Controlled with: systemctl --user start|stop|status redeck
+# (the Decky plugin does the same). Not enabled at login by default.
+#
+# Output is not a terminal under systemd: serve never prints the token and
+# writes the pairing URL to $XDG_RUNTIME_DIR/redeck/pairing.txt (0600),
+# removed on exit; "redeck pair" redraws the QR code from it.
+#
+# Language: no --lang on purpose. serve follows the system
+# language, i.e. LC_ALL/LC_MESSAGES/LANG of the systemd user manager (on
+# SteamOS: LANG=en_US.UTF-8, so English), and falls back to French when
+# none is set or it is C/POSIX. Change the system language rather
+# than this unit.
+
+[Unit]
+Description=Action ReDeck daemon (memory search for single-player games, driven from a phone)
+
+[Service]
+Type=simple
+ExecStart=%h/redeck/redeck serve
+WorkingDirectory=%h
+UMask=0077
+NoNewPrivileges=yes
+# serve resumes paused games on SIGTERM before exiting.
+KillSignal=SIGTERM
+TimeoutStopSec=30
+# Restart only after a crash: a start without Wi-Fi exits with status 2,
+# and would only fail again.
+Restart=on-failure
+RestartSec=5
+RestartPreventExitStatus=2
+
+[Install]
+WantedBy=default.target

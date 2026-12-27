@@ -1,0 +1,8 @@
+Name:	game.x86_64
+State:	S (sleeping)
+Pid:	301
+PPid:	300
+Uid:	1001	1001	1001	1001
+Gid:	1001	1001	1001	1001
+VmData:	  500000 kB
+Threads:	20

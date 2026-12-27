@@ -1,0 +1,8 @@
+Name:	game
+State:	S (sleeping)
+Pid:	701
+PPid:	700
+Uid:	1001	1001	1001	1001
+Gid:	1001	1001	1001	1001
+VmData:	  400000 kB
+Threads:	20
